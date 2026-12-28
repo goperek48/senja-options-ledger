@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+senja-options-state.json
+bot.log
